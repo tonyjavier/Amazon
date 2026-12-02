@@ -30,7 +30,7 @@ A aplicação é uma landing page estática, sem endpoints próprios, autentica�
 ## 4. Pendências de infraestrutura
 
 - Os headers HTTP finais de produção, incluindo HSTS, CSP, `X-Content-Type-Options`, `Referrer-Policy` e `Permissions-Policy`, dependem do gateway de publicação do Manus ou de um domínio/CDN configurado. Eles devem ser conferidos na URL publicada.
-- Após a URL pública final ser confirmada, adicionar `canonical`, `og:url` e um `sitemap.xml` com a URL absoluta. Não usar o host interno do Preview como canonical.
+- A URL publicada confirmada foi usada em `canonical`, `og:url`, `sitemap.xml` e `robots.txt`. O host interno do Preview não é usado como canonical.
 - A cena Spline permanece desativada até que uma URL real seja fornecida em `ROBOT_SCENE_URL`.
 
 ## 5. Conclusão

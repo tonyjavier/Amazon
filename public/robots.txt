@@ -1,3 +1,4 @@
 User-agent: *
 Allow: /
 Disallow: /api/
+Sitemap: https://amazonservic-kc9egbzj.manus.space/sitemap.xml

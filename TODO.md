@@ -20,11 +20,11 @@
 - [x] Omitir canonical e `og:url` até haver um domínio público real confirmado; não publicar hosts internos do Preview como URLs canônicas.
 - [x] Adicionar fallback `404.html` com `noindex`, revisar placeholders e registrar a auditoria defensiva em `SECURITY-AUDIT.md`.
 - [x] Atualizar Vite para 8.4.0, confirmar `npm audit` sem vulnerabilidades e aplicar SRI SHA-384 aos scripts CDN.
-- [ ] Adicionar `sitemap.xml`, canonical e `og:url` usando a URL pública final confirmada pelo Manus.
+- [x] Adicionar `sitemap.xml`, canonical e `og:url` usando a URL publicada confirmada pelo Manus; o host interno do Preview não é usado.
 
 ## Entrega Manus e GitHub
 
 - [x] Inicializar o projeto Webdev Amazon Service, declarar `npm run dev` na porta 3000 e registrar diagnósticos HTML, CSS, JavaScript e JSON.
 - [x] Validar build, conteúdo HTML sem JavaScript, manifesto, robots, fallback 404 e servidor do Preview.
-- [ ] Criar checkpoint no `main`, fazer push para `tonyjavier/Amazon` e publicar pelo MCP do Manus.
-- [ ] Verificar a URL pública publicada e os headers HTTP finais antes de concluir a entrega.
+- [x] Criar checkpoint no `main`, fazer push para `tonyjavier/Amazon` e publicar a versão inicial pelo MCP do Manus.
+- [ ] Confirmar a visibilidade pública no cartão de publicação e verificar os headers HTTP finais após a abertura do acesso.
