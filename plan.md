@@ -1,43 +1,47 @@
-# Amazon Service — réplica visual
+# Amazon Service — redesign editorial
+
+## Modo
+
+Redesign · Overhaul. A estética dark-industrial anterior foi substituída por uma linguagem de oficina editorial, preservando a marca, os serviços reais, o telefone/WhatsApp, SEO, acessibilidade e responsividade.
 
 ## Direção visual
 
-A referência fornecida define uma estética editorial dark-industrial: fundo quase preto com nuance verde, navegação mínima, um mosaico compacto de imagens no centro do hero e uma mensagem curta em alto contraste. O conteúdo original de comunicação visual e solda industrial permanece como base editorial para as seções abaixo da dobra.
+A referência fornecida tem a lógica de um portfólio editorial: muito espaço negativo, tipografia grande, narrativa por listas e transições calmas. A Amazon Service traduz essa estrutura para comunicação visual, metal e instalação, sem copiar conteúdo, identidade ou provas da referência.
 
 ### Design Movement
 Editorial industrial minimalista, com inspiração em estúdios criativos independentes e fotografia de arquitetura.
 
 ### Core Principles
-- Contraste alto, poucos elementos e muito espaço negativo.
-- Verde-lima como assinatura de ação e energia.
-- Mosaicos e recortes diagonais como referência a chapas, soldas e materiais.
-- Movimento curto, funcional e desacelerado; nada compete com o CTA.
+- A primeira tela explica o serviço em segundos e funciona como capa editorial.
+- A matéria do trabalho aparece em vídeo ambiental e estudos visuais, sem fingir obras reais.
+- Listas, linhas e respiro substituem grades genéricas e excesso de componentes.
+- Movimento curto e silencioso; nada compete com o CTA.
 
 ### Color Philosophy
-O quase-preto `#070b09` cria uma superfície silenciosa para que o verde-lima `#6EDC8F` funcione como luz de oficina. `#14705A` e `#10201A` conectam a comunicação visual à ideia de estrutura metálica; `#D9B54A` é reservado para pequenos acentos de acabamento.
+O carvão `#11120F` vem do ambiente de oficina sob pouca luz. O marfim `#EEE9DE` cria leitura e respiro; o verde ácido `#C8F04A` é reservado para ação e foco; a ferrugem `#B9683E` fecha a narrativa com calor material; o musgo `#26352C` dá profundidade.
 
 ### Layout Paradigm
-Hero de tela cheia com composição central deslocada apenas o suficiente para parecer editorial, navegação fixa e seções posteriores com ritmos alternados. O mosaico usa quatro cartões de proporções assimétricas em vez de uma grade rígida.
+Hero de tela cheia com vídeo ambiental, título enorme e uma coluna lateral de orientação. Depois, manifesto em faixa ácida, serviços em lista editorial, processo em três movimentos, estudos abstratos de material e CTA final.
 
 ### Signature Elements
-- Marca AS em neon no topo esquerdo.
-- Mosaico de quatro painéis abstratos verde-industriais com zoom sutil.
-- Headline curta com a primeira palavra em verde-lima e CTA cápsula.
+- Vídeo silencioso de uma oficina vazia como textura de abertura.
+- Headline “Presença que se constrói.” com verde ácido como ação, não como decoração.
+- Lista de serviços que se desloca levemente no hover e mantém o ritmo editorial.
 
 ### Interaction Philosophy
-As interações são discretas: brilho suave no hover, deslocamento mínimo no CTA, rastro de luz do mouse nas seções escuras, arraste nas peças e caderno folheável. Tudo é desativado ou simplificado para reduced-motion/save-data.
+Links são diretos e previsíveis; linhas de serviço levam ao WhatsApp com contexto; o aviso de cookies permite ver detalhes e salvar uma escolha. Foco visível, teclado e reduced-motion são tratados como parte do acabamento.
 
 ### Animation
-A entrada do hero segue o relógio de 2,31s solicitado, com máquina de estados `pending → running → complete`. O canvas metálico usa três.js somente no hero, pausa fora da viewport e cai para o gradiente CSS em caso de erro. O robô Spline é carregado sob demanda apenas quando sua seção se aproxima da viewport e mantém poster caso a cena não esteja configurada.
+O hero usa um clipe ambiental de 5 segundos, silencioso, em loop e com fallback cromático para reduced-motion. O movimento restante é curto: navegação que se condensa, linhas que respondem ao hover e transições sem bloquear leitura.
 
 ### Typography System
-Barlow para texto corrido e navegação; Barlow Condensed para headlines e labels. Corpo compacto, uppercase apenas em navegação/CTAs, tracking generoso para microcopy.
+Anybody para títulos grandes e DM Sans para texto, navegação e controles. Corpo confortável a partir de 17px, measure limitado a aproximadamente 70ch e uppercase apenas em labels funcionais.
 
 ### Brand Essence
 Amazon Service transforma ideias comerciais em comunicação visual e estruturas metálicas instaladas. Personalidade: precisa, direta, confiável.
 
 ### Brand Voice
-Headlines: diretas e memoráveis. CTAs: comerciais sem pressão. Exemplos: “Ideias que viram presença.” e “Vamos tirar isso do papel.”
+Direta, visual e concreta. Headlines falam de presença, espaço e matéria. CTAs convidam à conversa sem prometer preço, prazo ou resultado não comprovado.
 
 ### Wordmark & Logo
 Marca compacta formada pelas letras AS em barras geométricas, lembrando perfis metálicos e setas de movimento.
@@ -45,8 +49,10 @@ Marca compacta formada pelas letras AS em barras geométricas, lembrando perfis 
 ### Signature Brand Color
 Verde-lima `#6EDC8F`.
 
-## Estrutura
+## Jurídico
 
-- `index.html`: documento único com CSS, markup, canvas WebGL e todos os comportamentos em JavaScript sem React.
-- `package.json`: servidor Vite mínimo para Preview e build estático.
-- `public/manus-routes.json`: manifesto da rota única `/`.
+O site usa apenas o cookie essencial `as_cookie_consent`, não usa analytics, publicidade ou cookies de marketing e não tem formulário próprio. As páginas `/privacidade.html`, `/cookies.html` e `/termos.html` estão ligadas no rodapé e compartilham o mesmo controle de preferências.
+
+## Conteúdo
+
+Não há clientes, números, avaliações, cases ou fotografias de obras inventadas. Os blocos visuais abstratos são explicitamente identificados como estudos de materiais. O canal de conversão é o WhatsApp factual `(65) 99325-5985`.

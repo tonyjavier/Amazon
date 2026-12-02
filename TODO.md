@@ -1,4 +1,4 @@
-# TODO — Amazon Service
+# TODO — Amazon Service · redesign editorial
 
 ## Conteúdo e identidade
 
@@ -28,3 +28,16 @@
 - [x] Validar build, conteúdo HTML sem JavaScript, manifesto, robots, fallback 404 e servidor do Preview.
 - [x] Criar checkpoint no `main`, fazer push para `tonyjavier/Amazon` e publicar a versão inicial pelo MCP do Manus.
 - [ ] Confirmar a visibilidade pública no cartão de publicação e verificar os headers HTTP finais após a abertura do acesso.
+
+- [x] Refazer a homepage em linguagem editorial de oficina, com vídeo ambiental, serviços em lista, processo, estudos materiais e CTA direto.
+- [x] Criar páginas públicas de privacidade/LGPD, cookies e termos de uso, ligadas no rodapé.
+- [x] Implementar consentimento funcional para o cookie essencial `as_cookie_consent`, sem analytics ou cookies de marketing.
+
+
+## Rodada final do redesign editorial
+
+- [x] Incluir as quatro páginas estáticas no output `dist/` do Vite, com `legal.css` compartilhado.
+- [x] Corrigir contraste do CTA, espaçamento de seções e recorte do wordmark em desktop e mobile.
+- [x] Completar title, description e visualizações Open Graph das páginas públicas.
+- [x] Validar o banner, modal, botão Voltar, Escape, preferências no rodapé e aceite do cookie essencial em navegador.
+- [x] Confirmar vídeo H.264 silencioso, build final, detector visual limpo e `npm audit --omit=dev` sem vulnerabilidades.

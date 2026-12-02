@@ -1,5 +1,8 @@
 {
   "routes": [
-    {"path":"/","title":"Amazon Service — Comunicação visual e solda industrial"}
+    {"path":"/","title":"Amazon Service — Comunicação visual e solda industrial"},
+    {"path":"/privacidade.html","title":"Privacidade e LGPD — Amazon Service"},
+    {"path":"/cookies.html","title":"Cookies — Amazon Service"},
+    {"path":"/termos.html","title":"Termos de uso — Amazon Service"}
   ]
 }

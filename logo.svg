@@ -7,5 +7,5 @@
     <path fill="#e5f2ad" d="M29 0h24v46H36L29 34z"/>
     <path fill="#9edb62" d="M58 0h24v12L65 46H58z"/>
   </g>
-  <text x="130" y="61" fill="#f5f6ed" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" letter-spacing="5">AMAZON SERVICE</text>
+  <text x="126" y="60" fill="#f5f6ed" font-family="Arial,Helvetica,sans-serif" font-size="24" font-weight="700" letter-spacing="3">AMAZON SERVICE</text>
 </svg>
