@@ -1,0 +1,30 @@
+# TODO — Amazon Service
+
+## Conteúdo e identidade
+
+- [x] Entregar landing page responsiva com fundo preto esverdeado, navegação superior minimalista, marca compacta, mosaico central de quatro painéis, headline em verde-lima/branco, subtítulo e CTA arredondado.
+- [x] Preservar os textos institucionais, paleta `#6EDC8F`, `#14705A`, `#10201A`, `#D9B54A`, tipografia Barlow, tema claro/escuro, WhatsApp configurável, carrossel de serviços, caderno, galeria, CTA e rodapé do HTML enviado.
+- [x] Manter endereço, cidade, horário e Instagram como dados explicitamente não informados até confirmação; preservar o telefone e WhatsApp já presentes no projeto.
+
+## Efeitos e acessibilidade
+
+- [x] Implementar a máquina de estados `data-hero-intro="pending|running|complete"`, relógio `INTRO_MS = 2310`, pausa com aba oculta, fallback para reduced motion, save-data, erro de WebGL e `<noscript>` visível.
+- [x] Implementar o fundo metálico WebGL do hero com três.js r128, uniforms de tempo/entrada/rolagem/pointer, limites de FPS e fallback CSS.
+- [x] Manter a seção `#robo` entre serviços e motivos, com poster, carregamento lazy de Spline por versão fixa, câmera responsiva, acessibilidade, interação hover e fallback sem erro visível; a URL da cena permanece desativada enquanto não for fornecida.
+- [x] Implementar a persiana do hero via ScrollTrigger somente quando motion e save-data permitirem, sem scroll horizontal em larguras móveis ou desktop.
+- [x] Adicionar foco visível, alvos de toque mínimos, labels, navegação por teclado e ícones SVG; remover símbolos Unicode usados como ícones.
+
+## SEO e segurança
+
+- [x] Disponibilizar conteúdo rastreável no HTML inicial com título, descrição, palavras-chave, Open Graph, Twitter Card, `h1`, manifesto de rota e `robots.txt`.
+- [x] Omitir canonical e `og:url` até haver um domínio público real confirmado; não publicar hosts internos do Preview como URLs canônicas.
+- [x] Adicionar fallback `404.html` com `noindex`, revisar placeholders e registrar a auditoria defensiva em `SECURITY-AUDIT.md`.
+- [x] Atualizar Vite para 8.4.0, confirmar `npm audit` sem vulnerabilidades e aplicar SRI SHA-384 aos scripts CDN.
+- [ ] Adicionar `sitemap.xml`, canonical e `og:url` usando a URL pública final confirmada pelo Manus.
+
+## Entrega Manus e GitHub
+
+- [x] Inicializar o projeto Webdev Amazon Service, declarar `npm run dev` na porta 3000 e registrar diagnósticos HTML, CSS, JavaScript e JSON.
+- [x] Validar build, conteúdo HTML sem JavaScript, manifesto, robots, fallback 404 e servidor do Preview.
+- [ ] Criar checkpoint no `main`, fazer push para `tonyjavier/Amazon` e publicar pelo MCP do Manus.
+- [ ] Verificar a URL pública publicada e os headers HTTP finais antes de concluir a entrega.
